@@ -31,7 +31,6 @@
       min-height: 100vh;
     }
 
-
     /* =========================================================
        LEFT SIDEBAR
        ========================================================= */
@@ -39,37 +38,27 @@
     .sidebar {
       width: 300px;
       min-height: 100vh;
-
       background: #0f172a;
       color: white;
-
       padding: 40px 28px;
-
       position: fixed;
       left: 0;
       top: 0;
-
       display: flex;
       flex-direction: column;
       align-items: center;
     }
-
 
     /* PROFILE PHOTO */
 
     .profile-photo {
       width: 190px;
       height: 250px;
-
       object-fit: cover;
-
       border-radius: 12px;
-
       margin-bottom: 22px;
-
       border: 3px solid rgba(255,255,255,0.25);
     }
-
 
     /* NAME */
 
@@ -79,14 +68,12 @@
       margin-bottom: 6px;
     }
 
-
     .degree-title {
       text-align: center;
       color: #cbd5e1;
       font-size: 14px;
       margin-bottom: 16px;
     }
-
 
     /* TECHNICAL SKILLS */
 
@@ -98,7 +85,6 @@
       line-height: 1.8;
     }
 
-
     /* NAVIGATION */
 
     .navigation {
@@ -107,48 +93,34 @@
 
     .nav-button {
       width: 100%;
-
       border: none;
-
       background: transparent;
       color: #cbd5e1;
-
       padding: 13px 16px;
-
       margin-bottom: 7px;
-
       font-size: 15px;
-
       text-align: left;
-
       border-radius: 8px;
-
       cursor: pointer;
-
       transition: 0.25s;
     }
-
 
     .nav-button:hover {
       background: #1e293b;
       color: white;
     }
 
-
     .nav-button.active {
       background: #14b8a6;
       color: white;
     }
 
-
     /* SOCIAL LINKS */
 
     .social-links {
       margin-top: auto;
-
       display: flex;
       gap: 14px;
-
       padding-top: 30px;
     }
 
@@ -162,38 +134,27 @@
       color: white;
     }
 
-
-
     /* =========================================================
        RIGHT CONTENT
        ========================================================= */
 
     .main-content {
-
       margin-left: 300px;
-
       width: calc(100% - 300px);
-
-      padding: 60px;
-
       max-width: 1300px;
       padding: 50px 60px;
     }
-
 
     .section {
       display: none;
       animation: fadeIn 0.3s ease;
     }
 
-
     .section.active {
       display: block;
     }
 
-
     @keyframes fadeIn {
-
       from {
         opacity: 0;
         transform: translateY(5px);
@@ -206,451 +167,376 @@
 
     }
 
-
     .section-title {
-
       font-size: 34px;
-
       color: #0f172a;
-
       margin-bottom: 8px;
     }
 
-
     .section-subtitle {
-
       color: #64748b;
-
       margin-bottom: 32px;
-
       max-width: 700px;
     }
-
-
 
     /* =========================================================
        ABOUT ME
        ========================================================= */
 
     .about-card {
-
       background: white;
-
       border-radius: 14px;
-
       padding: 35px;
-
       box-shadow: 0 5px 18px rgba(0,0,0,0.06);
-
       max-width: 850px;
     }
 
-
     .about-card h2 {
-
       margin-bottom: 15px;
-
       color: #0f172a;
     }
 
-
     .about-card p {
-
       margin-bottom: 18px;
-
       color: #475569;
     }
 
-
     .skill-tags {
-
       display: flex;
-
       flex-wrap: wrap;
-
       gap: 10px;
-
       margin-top: 20px;
     }
 
-
     .skill-tag {
-
       background: #e6fffb;
-
       color: #0f766e;
-
       padding: 7px 13px;
-
       border-radius: 20px;
-
       font-size: 13px;
-
       font-weight: bold;
     }
 
+    /* PROJECT CARDS */
 
+    .course-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 6px;
+    }
+
+    .course-item {
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 20px 22px;
+      background: #f8fafc;
+    }
+
+    .course-name {
+      font-size: 16px;
+      font-weight: bold;
+      color: #0f172a;
+      margin-bottom: 10px;
+    }
+
+    .course-code {
+      display: inline-block;
+      background: #0f172a;
+      color: white;
+      font-size: 12px;
+      padding: 2px 9px;
+      border-radius: 6px;
+      margin-right: 8px;
+      vertical-align: 2px;
+    }
+
+    .course-project {
+      font-size: 14px;
+      font-weight: bold;
+      color: #0f766e;
+      margin-bottom: 4px;
+    }
+
+    .course-project a {
+      color: #0f766e;
+    }
+
+    .course-skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .course-skills .skill-tag {
+      font-size: 12px;
+      padding: 5px 11px;
+    }
+
+    .tag-label {
+      font-size: 11px;
+      font-weight: bold;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-top: 14px;
+      margin-bottom: 6px;
+    }
+
+    .course-skills.with-label {
+      margin-top: 0;
+    }
+
+    .area-tag {
+      display: inline-block;
+      background: #ecfccb;
+      color: #3f6212;
+      padding: 5px 11px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+    }
 
     /* =========================================================
-       EDUCATION CARDS
+       EDUCATION TIMELINE
        ========================================================= */
 
-    .education-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
-      width: 100%;
-      max-width: 1100px;
-      align-items: stretch;
+    .timeline {
+      position: relative;
+      max-width: 950px;
+      padding-left: 36px;
     }
 
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 11px;
+      top: 8px;
+      bottom: 8px;
+      width: 3px;
+      background: #cbd5e1;
+      border-radius: 2px;
+    }
 
-    .education-card {
+    .timeline-item {
+      position: relative;
+      margin-bottom: 28px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -34px;
+      top: 26px;
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      background: #14b8a6;
+      border: 4px solid #f4f6f8;
+      box-shadow: 0 0 0 2px #14b8a6;
+    }
+
+    .timeline-item.past .timeline-dot {
+      background: #0f172a;
+      box-shadow: 0 0 0 2px #0f172a;
+    }
+
+    .timeline-card {
       background: white;
       border-radius: 14px;
-      overflow: hidden;
+      padding: 26px 28px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.07);
-      cursor: pointer;
-      transition: 0.25s;
-      min-height: 520px;
-      width: 100%;
-      min-width: 0;
       display: flex;
-      flex-direction: column;
+      gap: 24px;
+      align-items: flex-start;
     }
 
-
-    .education-card:hover {
-
-      transform: translateY(-6px);
-
-      box-shadow: 0 9px 25px rgba(0,0,0,0.12);
-    }
-
-
-    .education-card img {
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      object-fit: contain;
-      background: white;
-      padding: 28px;
-      display: block;
-    }
-
-
-    .education-card-content {
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
+    .timeline-body {
       flex: 1;
+      min-width: 0;
     }
 
+    .timeline-date {
+      font-size: 13px;
+      color: #14b8a6;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
 
-    .education-card h3 {
-
-      font-size: 19px;
-
+    .timeline-body h3 {
+      font-size: 20px;
       color: #0f172a;
-
-      margin-bottom: 8px;
+      margin-bottom: 4px;
     }
 
-
-    .education-card .faculty {
+    .timeline-school {
       font-size: 14px;
       font-weight: 600;
       color: #334155;
-      margin-bottom: 2px;
     }
 
-    .education-card .location {
+    .timeline-location {
       font-size: 13px;
       color: #64748b;
       margin-bottom: 12px;
     }
 
-
-    .education-card .degree {
-
+    .timeline-body p.timeline-text {
       font-size: 14px;
-
       color: #475569;
-
-      margin-bottom: 12px;
     }
 
+    .timeline-body .skill-tags {
+      margin-top: 14px;
+    }
 
-    .education-card .year {
+    @media(max-width: 700px) {
+      .timeline-card {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
 
-      font-size: 13px;
+    .timeline-list {
+      padding-left: 18px;
+      color: #475569;
+      font-size: 14px;
+    }
 
-      color: #14b8a6;
+    .timeline-list li {
+      margin-bottom: 6px;
+    }
 
+    .sub-role {
+      border-left: 2px solid #e2e8f0;
+      padding-left: 16px;
+      margin-top: 14px;
+    }
+
+    .sub-role-title {
+      font-size: 15px;
       font-weight: bold;
-    }
-
-
-    .view-details {
-
-      margin-top: auto;
-      padding-top: 16px;
-
-      color: #0f766e;
-
-      font-size: 13px;
-
-      font-weight: bold;
-    }
-
-
-
-    /* =========================================================
-       EDUCATION DETAILS
-       ========================================================= */
-
-    .education-details {
-
-      display: none;
-
-      background: white;
-
-      border-radius: 14px;
-
-      overflow: hidden;
-
-      box-shadow: 0 4px 18px rgba(0,0,0,0.07);
-
-      max-width: 950px;
-    }
-
-
-    .school-banner {
-
-      width: 100%;
-
-      height: 300px;
-
-      object-fit: cover;
-    }
-
-
-    .education-detail-content {
-
-      padding: 35px;
-    }
-
-
-    .education-detail-content h2 {
-
-      font-size: 30px;
-
       color: #0f172a;
-
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
 
-
-    .education-detail-content h3 {
-
-      font-size: 18px;
-
-      color: #475569;
-
-      margin-bottom: 5px;
-
+    .sub-role-date {
+      font-size: 13px;
       font-weight: normal;
-    }
-
-
-    .education-date {
-
       color: #14b8a6;
-
-      font-weight: bold;
-
-      margin-bottom: 25px;
-    }
-
-
-    .education-detail-content h4 {
-
-      margin-top: 25px;
-
-      margin-bottom: 10px;
-
-      color: #0f172a;
-
-      font-size: 18px;
-    }
-
-
-    .education-detail-content p {
-
-      color: #475569;
-    }
-
-
-    .back-button {
-
-      border: none;
-
-      background: transparent;
-
-      color: #0f766e;
-
-      font-size: 14px;
-
-      font-weight: bold;
-
-      cursor: pointer;
-
-      margin-bottom: 20px;
-    }
-
-
-    .back-button:hover {
-
-      text-decoration: underline;
+      white-space: nowrap;
     }
 
     /* =========================================================
        PROJECTS
        ========================================================= */
 
-    .project-grid {
+    /* COURSEWORK PROJECT CARDS (PROJECTS TAB) */
 
+    .project-panel .course-list {
       display: grid;
-
-      grid-template-columns: repeat(2, 1fr);
-
-      gap: 24px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 0;
     }
 
-
-    .project-card {
-
+    .project-panel .course-item {
       background: white;
-
+      border: none;
       border-radius: 14px;
-
-      overflow: hidden;
-
+      padding: 24px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.07);
-
       transition: 0.25s;
     }
 
-
-    .project-card:hover {
-
-      transform: translateY(-5px);
-
+    .project-panel .course-item:hover {
+      transform: translateY(-4px);
       box-shadow: 0 9px 24px rgba(0,0,0,0.11);
     }
 
-
-    .project-card img {
-
-      width: 100%;
-
-      height: 220px;
-
-      object-fit: cover;
+    .course-item .course-description {
+      font-size: 14px;
+      color: #475569;
     }
 
-
-    .project-content {
-
-      padding: 23px;
+    @media(max-width: 1000px) {
+      .project-panel .course-list {
+        grid-template-columns: 1fr;
+      }
     }
 
+    /* PROJECT SUB-TABS */
 
-    .project-content h3 {
+    .project-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+      border-bottom: 2px solid #e2e8f0;
+    }
 
-      margin-bottom: 10px;
+    .project-tab {
+      border: none;
+      background: transparent;
+      color: #64748b;
+      font-size: 15px;
+      font-weight: bold;
+      padding: 12px 16px;
+      margin-bottom: -2px;
+      border-bottom: 3px solid transparent;
+      cursor: pointer;
+      transition: 0.2s;
+    }
 
+    .project-tab:hover {
       color: #0f172a;
     }
 
-
-    .project-content p {
-
-      color: #475569;
-
-      font-size: 14px;
-
-      margin-bottom: 15px;
-    }
-
-
-    .project-tools {
-
+    .project-tab.active {
       color: #0f766e;
-
-      font-size: 13px;
-
-      font-weight: bold;
+      border-bottom-color: #14b8a6;
     }
 
+    .project-panel {
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
 
+    .project-panel.active {
+      display: block;
+    }
 
     /* =========================================================
        MOBILE
        ========================================================= */
 
-    @media(max-width: 1000px) {
-
-      .education-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .project-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-
     @media(max-width: 700px) {
-
       .portfolio {
         display: block;
       }
 
-
       .sidebar {
-
         position: relative;
-
         width: 100%;
-
         min-height: auto;
       }
 
-
       .profile-photo {
-
         width: 150px;
-
         height: 200px;
       }
 
-
       .main-content {
-
         margin-left: 0;
-
         width: 100%;
-
         padding: 30px 20px;
       }
 
-
-      .education-grid {
-        grid-template-columns: 1fr;
-      }
-
       .social-links {
-
         margin-top: 25px;
       }
 
@@ -658,7 +544,6 @@
 
   </style>
 </head>
-
 
 
 <body>
@@ -671,8 +556,6 @@
          ====================================================== -->
 
     <aside class="sidebar">
-
-      <!-- Replace profile.jpg with your actual uploaded filename -->
 
       <img
         src="IMG_5060.JPG"
@@ -714,6 +597,14 @@
 
         <button
           class="nav-button"
+          onclick="showSection('experience', this)"
+        >
+          Experience
+        </button>
+
+
+        <button
+          class="nav-button"
           onclick="showSection('projects', this)"
         >
           Projects
@@ -724,16 +615,22 @@
 
       <div class="social-links">
 
-        <a href="#" target="_blank">
-          Contact Me
+        <a href="mailto:prethela.zolok@mail.mcgill.ca">
+          Email
         </a>
 
-    
+        <a href="https://www.linkedin.com/in/prethelaparvin" target="_blank" rel="noopener">
+          LinkedIn
+        </a>
+
+        <a href="https://github.com/Prethela-Parvin" target="_blank" rel="noopener">
+          GitHub
+        </a>
+
 
       </div>
 
     </aside>
-
 
 
     <!-- ======================================================
@@ -741,7 +638,6 @@
          ====================================================== -->
 
     <main class="main-content">
-
 
 
       <!-- ====================================================
@@ -766,16 +662,16 @@
           <h2>Hello, I'm Prethela.</h2>
 
           <p>
-            I love asking "why?" and "how can this be better?" 
-            That mindset has shaped both my academic and professional journey in analytics. 
-            I'm passionate about turning messy data into meaningful insights, solving problems, 
-            improving processes, and exploring how analytics and AI can help organizations work smarter. 
-            This curiosity led me to pursue a Master's in Management Analytics at McGill University and work on projects 
+            I love asking "why?" and "how can this be better?"
+            That mindset has shaped both my academic and professional journey in analytics.
+            I'm passionate about turning messy data into meaningful insights, solving problems,
+            improving processes, and exploring how analytics and AI can help organizations work smarter.
+            This curiosity led me to pursue a Master's in Management Analytics at McGill University and work on projects
             across industries ranging from consumer goods to artificial intelligence.
           </p>
 
           <p>
-           When I'm not analyzing data or debugging code, you'll probably find me painting, dancing, or practicing my French while 
+           When I'm not analyzing data or debugging code, you'll probably find me painting, dancing, or practicing my French while
             exploring the city of Montreal. Fun fact: I'm essentially a walking Montreal travel guide!
             I always have a list of café and restaurant recommendations ready for any neighborhood, occasion, or vibe.
           </p>
@@ -809,8 +705,6 @@
       </section>
 
 
-
-
       <!-- ====================================================
            EDUCATION
            ==================================================== -->
@@ -818,299 +712,301 @@
       <section id="education" class="section">
 
 
-        <!-- EDUCATION LIST -->
-
-        <div id="education-list">
-
-
-          <h2 class="section-title">
-            Education
-          </h2>
+        <h2 class="section-title">
+          Education
+        </h2>
 
 
-          <p class="section-subtitle">
-            Click on an institution to learn more about my academic
-            experience.
-          </p>
+        <div class="timeline">
 
 
+          <!-- MMA -->
 
-          <div class="education-grid">
+          <div class="timeline-item">
 
+            <span class="timeline-dot"></span>
 
-            <!-- EDUCATION 1 -->
-
-            <div
-              class="education-card"
-              onclick="showEducationDetail('mma-detail')"
-            >
-
-              <img
-                src="mcgill-university.png"
-                alt="McGill University"
-              >
-
-              <div class="education-card-content">
-                <h3>McGill University</h3>
-                <p class="faculty">
-                   Desautels Faculty of Management
-                </p>
-                <p class="location">
-                  Montreal, Quebec, Canada
-                </p>
-                <p class="degree">
-                  Master of Management in Analytics
-                </p>
-                <p class="year">
-                  2026 – Present
-                </p>
-
-                 <p class="view-details">
-                  View Details →
-                </p>
-              </div>
-            </div>
+            <div class="timeline-card">
 
 
-            <!-- EDUCATION 2 -->
+              <div class="timeline-body">
 
-            <div
-              class="education-card"
-              onclick="showEducationDetail('bcom-detail')"
-            >
+                <p class="timeline-date">2026 – Present</p>
 
-              <img
-                src="mcgill-university.png"
-                alt="McGill University"
-              >
+                <h3>Master of Management in Analytics</h3>
 
-              <div class="education-card-content">
+                <p class="timeline-school">McGill University · Desautels Faculty of Management</p>
 
-                <h3>McGill University</h3>
+                <p class="timeline-location">Montreal, Quebec, Canada</p>
 
-                <p class="faculty">
-                  Desautels Faculty of Management
-                </p>
-
-                <p class="location">
-                  Montreal, Quebec, Canada
-                </p>
-
-                <p class="degree">
-                  Bachelor of Commerce – Business Analytics
-                </p>
-
-                <p class="year">
-                  2022 – 2026
-                </p>
-
-                <p class="view-details">
-                  View Details →
-                </p>
+                <div class="skill-tags">
+                  <span class="skill-tag">Deep Learning &amp; AI</span>
+                  <span class="skill-tag">Enterprise Machine Learning &amp; MLOps</span>
+                  <span class="skill-tag">Text &amp; Social Media Analytics</span>
+                  <span class="skill-tag">Multivariate Statistical Analysis</span>
+                  <span class="skill-tag">Data &amp; Distributed Systems</span>
+                  <span class="skill-tag">Analytics Consulting</span>
+                </div>
 
               </div>
 
             </div>
 
-            
+          </div>
+
+
+          <!-- BCOM -->
+
+          <div class="timeline-item past">
+
+            <span class="timeline-dot"></span>
+
+            <div class="timeline-card">
+
+
+              <div class="timeline-body">
+
+                <p class="timeline-date">2022 – 2025</p>
+
+                <h3>Bachelor of Commerce – Business Analytics &amp; Entrepreneurship</h3>
+
+                <p class="timeline-school">McGill University · Desautels Faculty of Management</p>
+
+                <p class="timeline-location">Montreal, Quebec, Canada</p>
+
+                <p class="timeline-text"><strong>GPA: 3.5 / 4.0</strong></p>
+
+                <div class="skill-tags">
+                  <span class="skill-tag">Statistics &amp; Decision Analytics</span>
+                  <span class="skill-tag">Machine Learning &amp; Data Mining</span>
+                  <span class="skill-tag">Data Analysis &amp; Visualization</span>
+                  <span class="skill-tag">Databases &amp; Information Systems</span>
+                  <span class="skill-tag">Operations &amp; Strategic Management</span>
+                  <span class="skill-tag">Marketing, E-Commerce &amp; Retail Analytics</span>
+                </div>
+
+              </div>
 
             </div>
 
-
           </div>
 
-      
+          <div class="timeline-item past">
 
+            <span class="timeline-dot"></span>
 
+            <div class="timeline-card">
 
+              <div class="timeline-body">
 
-        <!-- ==================================================
-             MMA DETAILS
-             ================================================== -->
+                <p class="timeline-date">2021 – 2022</p>
 
-        <div
-          id="mma-detail"
-          class="education-details"
-        >
+                <h3>AS &amp; A Level Examinations</h3>
 
+                <p class="timeline-school">Mastermind English Medium School · Cambridge International Examinations</p>
 
-          <img
-            src="mcgill-campus.jpg"
-            alt="McGill University Campus"
-            class="school-banner"
-          >
+                <p class="timeline-location">Dhaka, Bangladesh</p>
 
+                <p class="timeline-text"><strong>GPA: 4.0 / 4.0</strong></p>
 
-          <div class="education-detail-content">
+                <div class="skill-tags">
+                  <span class="skill-tag">Advanced Mathematics &amp; Statistics</span>
+                  <span class="skill-tag">Business Studies</span>
+                  <span class="skill-tag">Accounting</span>
+                  <span class="skill-tag">Economics</span>
+                </div>
 
-
-            <button
-              class="back-button"
-              onclick="showEducationList()"
-            >
-              ← Back to Education
-            </button>
-
-
-            <h2>
-              McGill University
-            </h2>
-
-
-            <h3>
-              Master of Management in Analytics
-            </h3>
-
-
-            <p class="education-date">
-              2026 – Present
-            </p>
-
-
-            <h4>
-              About the Program
-            </h4>
-
-
-            <p>
-              I am currently pursuing a Master of Management in
-              Analytics at McGill University. The program combines
-              advanced analytical methods with business strategy and
-              focuses on applying data, machine learning, optimization,
-              and artificial intelligence to real-world business
-              problems.
-            </p>
-
-
-            <h4>
-              Key Areas
-            </h4>
-
-
-            <div class="skill-tags">
-
-              <span class="skill-tag">
-                Machine Learning
-              </span>
-
-              <span class="skill-tag">
-                Decision Analytics
-              </span>
-
-              <span class="skill-tag">
-                Python
-              </span>
-
-              <span class="skill-tag">
-                Database Management
-              </span>
-
-              <span class="skill-tag">
-                Artificial Intelligence
-              </span>
+              </div>
 
             </div>
 
+          </div>
+
+          <div class="timeline-item past">
+
+            <span class="timeline-dot"></span>
+
+            <div class="timeline-card">
+
+              <div class="timeline-body">
+
+                <p class="timeline-date">2020</p>
+
+                <h3>O Level Examinations</h3>
+
+                <p class="timeline-school">Mastermind English Medium School · Cambridge International Examinations</p>
+
+                <p class="timeline-location">Dhaka, Bangladesh</p>
+
+                <p class="timeline-text"><strong>GPA: 4.0 / 4.0</strong></p>
+
+                <div class="skill-tags">
+                  <span class="skill-tag">Mathematics</span>
+                  <span class="skill-tag">English Language</span>
+                  <span class="skill-tag">Bengali Language</span>
+                  <span class="skill-tag">Physics</span>
+                  <span class="skill-tag">Chemistry</span>
+                  <span class="skill-tag">Accounting</span>
+                  <span class="skill-tag">Economics</span>
+                </div>
+
+              </div>
+
+            </div>
 
           </div>
+
+          </div>
+
+
+        
+
+      </section>
+
+
+      <!-- ====================================================
+           EXPERIENCE
+           ==================================================== -->
+
+      <section id="experience" class="section">
+
+
+        <h2 class="section-title">
+          Work Experience
+        </h2>
+
+
+        <div class="timeline">
+
+          <div class="timeline-item past">
+
+            <span class="timeline-dot"></span>
+
+            <div class="timeline-card">
+
+              <div class="timeline-body">
+
+                <p class="timeline-date">Jan 2026 – Apr 2026</p>
+
+                <h3>Procurement Contract Manufacturing Intern</h3>
+
+                <p class="timeline-school">Danone · Internship</p>
+
+                <p class="timeline-location">Boucherville, Quebec, Canada</p>
+
+                <ul class="timeline-list">
+                  <li>Built and automated a scalable KPI dashboard tracking 12–15 contract manufacturing metrics by consolidating and cleaning data from 8–10 sources across SAP, Operations, Sales and Finance, and coding automated daily and monthly refresh workflows, saving about 2 hours of manual reporting per week.</li>
+                  <li>Partnered with cross-functional teams to translate business needs into measurable KPIs, delivering data-driven insights to support contract manufacturing performance, procurement negotiations and leadership reporting.</li>
+                </ul>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="timeline-item">
+
+            <span class="timeline-dot"></span>
+
+            <div class="timeline-card">
+
+              <div class="timeline-body">
+
+                <p class="timeline-date">Mar 2024 – Present</p>
+
+                <h3>IT Assistant</h3>
+
+                <p class="timeline-school">McGill Executive Institute · Part-time</p>
+
+                <p class="timeline-location">Montreal, Quebec, Canada · Remote</p>
+
+                <ul class="timeline-list">
+                  <li>Reduced technical issue-resolution time by 40% by developing standardized troubleshooting protocols and documentation and training moderators on technical procedures, enabling faster, more consistent support during live training sessions.</li>
+                  <li>Facilitated 50+ virtual courses and supported 100+ corporate trainees by managing Zoom and LMS tools, coordinating session activities and translating real-time technical solutions into clear guidance for non-technical users.</li>
+                </ul>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="timeline-item">
+
+            <span class="timeline-dot"></span>
+
+            <div class="timeline-card">
+
+              <div class="timeline-body">
+
+                <p class="timeline-date">Sep 2023 – Present</p>
+
+                <h3>Co-Founder</h3>
+
+                <p class="timeline-school">Bangi Inc. · Bangladeshi Food Catering</p>
+
+                <p class="timeline-location">Montreal, Quebec, Canada</p>
+
+                <ul class="timeline-list">
+                  <li>Led cross-functional operations across HR, Legal, Operations, Marketing and Finance to establish a Bangladeshi food catering startup and grow a recurring client base of individual, weekly-meal and event orders.</li>
+                  <li>Built ETL pipelines in Python to consolidate multi-source sales and demographic data into Power BI dashboards that revealed customer behaviour, demand patterns and sales trends, driving 15% business growth.</li>
+                  <li>Executed SEO-driven digital marketing and social media campaigns with targeted ads, keyword strategies and performance analytics, acquiring 500+ B2C clients and driving 25% revenue growth.</li>
+                  <li>Managed food stalls at cultural events serving 200+ customers, handling orders, payments and issues in real time under pressure.</li>
+                </ul>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="timeline-item past">
+
+            <span class="timeline-dot"></span>
+
+            <div class="timeline-card">
+
+              <div class="timeline-body">
+
+                <p class="timeline-date">Jan 2023 – Apr 2026</p>
+
+                <h3>McGill University – Desautels Faculty of Management</h3>
+
+                <p class="timeline-school">Part-time roles</p>
+
+                <p class="timeline-location">Montreal, Quebec, Canada</p>
+
+                
+                <div class="sub-role">
+                  <p class="sub-role-title">Experiential Learning Partner <span class="sub-role-date">· Nov 2025 – Apr 2026</span></p>
+                  <ul class="timeline-list">
+                    <li>Developed an online networking training module for first-year students, creating multimedia content, scripts and activities to build professional communication and networking skills.</li>
+                  </ul>
+                </div>
+                <div class="sub-role">
+                  <p class="sub-role-title">Data Workflow Analyst <span class="sub-role-date">· Nov 2025 – Dec 2025</span></p>
+                  <ul class="timeline-list">
+                    <li>Developed a Power BI dashboard for executive members to track performance metrics, creating a centralized reporting tool for evaluating performance and determining rewards, and enabling more consistent, data-driven decisions.</li>
+                  </ul>
+                </div>
+                <div class="sub-role">
+                  <p class="sub-role-title">IT Assistant <span class="sub-role-date">· Jan 2023 – Dec 2025</span></p>
+                  <ul class="timeline-list">
+                    <li>Designed an Excel reporting system with Python data-mining scripts to classify incidents, optimizing resource allocation and enabling evidence-based IT investments.</li>
+                    <li>Simulated scenarios to resolve system infrastructure incidents in under 10 minutes, ensuring uninterrupted operations for 3,000+ students and faculty.</li>
+                    <li>Collected first-hand data on room and equipment usage to inform infrastructure development decisions.</li>
+                  </ul>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
 
         </div>
-
-
-
-
-        <!-- ==================================================
-             BCOM DETAILS
-             ================================================== -->
-
-        <div
-          id="bcom-detail"
-          class="education-details"
-        >
-
-
-          <img
-            src="mcgill logo.png"
-            alt="McGill Desautels"
-            class="school-banner"
-          >
-
-
-          <div class="education-detail-content">
-
-
-            <button
-              class="back-button"
-              onclick="showEducationList()"
-            >
-              ← Back to Education
-            </button>
-
-
-            <h2>
-              McGill University
-            </h2>
-
-
-            <h3>
-              Bachelor of Commerce
-            </h3>
-
-
-            <p class="education-date">
-              2022 – 2026
-            </p>
-
-
-            <h4>
-              Academic Focus
-            </h4>
-
-
-            <p>
-              I completed my Bachelor of Commerce at the Desautels
-              Faculty of Management with a major in Business Analytics.
-              My studies combined business strategy with quantitative
-              analysis, programming, database management, machine
-              learning, and data visualization.
-            </p>
-
-
-            <h4>
-              Key Areas
-            </h4>
-
-
-            <div class="skill-tags">
-
-              <span class="skill-tag">
-                Business Analytics
-              </span>
-
-              <span class="skill-tag">
-                Python
-              </span>
-
-              <span class="skill-tag">
-                SQL
-              </span>
-
-              <span class="skill-tag">
-                Power BI
-              </span>
-
-              <span class="skill-tag">
-                Tableau
-              </span>
-
-            </div>
-
-
-          </div>
-
-        </div>
-
-
 
       </section>
 
@@ -1133,135 +1029,164 @@
         </p>
 
 
+        <div class="project-tabs">
 
-        <div class="project-grid">
+          <button class="project-tab active" onclick="showProjectTab('coursework-projects', this)">
+            Coursework Applied Projects
+          </button>
 
+          <button class="project-tab" onclick="showProjectTab('hackathon-projects', this)">
+            Hackathons &amp; Competitions
+          </button>
 
-          <!-- PROJECT 1 -->
-
-          <div class="project-card">
-
-            <img
-              src="rag-project.jpg"
-              alt="AI Job Search Platform"
-            >
-
-            <div class="project-content">
-
-              <h3>
-                AI-Powered Job Search Platform
-              </h3>
-
-              <p>
-                Developed a semantic job search prototype using vector
-                databases and Retrieval-Augmented Generation to match
-                natural-language job queries with relevant job
-                postings.
-              </p>
-
-              <p class="project-tools">
-                Python · ChromaDB · RAG · Llama · Vector Search
-              </p>
-
-            </div>
-
-          </div>
-
-
-
-          <!-- PROJECT 2 -->
-
-          <div class="project-card">
-
-            <img
-              src="agropur-project.jpg"
-              alt="Agropur Analytics Project"
-            >
-
-            <div class="project-content">
-
-              <h3>
-                Agropur Consumer Analytics
-              </h3>
-
-              <p>
-                Analyzed consumer and market data to identify customer
-                segments and provide data-driven product recommendations
-                for the frozen dessert category.
-              </p>
-
-              <p class="project-tools">
-                Python · Power BI · Data Analysis · Consumer Analytics
-              </p>
-
-            </div>
-
-          </div>
-
-
-
-          <!-- PROJECT 3 -->
-
-          <div class="project-card">
-
-            <img
-              src="airline-project.jpg"
-              alt="Airline Delay Prediction"
-            >
-
-            <div class="project-content">
-
-              <h3>
-                Airline Delay Prediction
-              </h3>
-
-              <p>
-                Developed predictive models using airline operational
-                data to identify factors associated with flight delays
-                and evaluate model performance.
-              </p>
-
-              <p class="project-tools">
-                Python · Machine Learning · Pandas · Scikit-learn
-              </p>
-
-            </div>
-
-          </div>
-
-
-
-          <!-- PROJECT 4 -->
-
-          <div class="project-card">
-
-            <img
-              src="powerbi-project.jpg"
-              alt="Power BI Dashboard"
-            >
-
-            <div class="project-content">
-
-              <h3>
-                Business Intelligence Dashboard
-              </h3>
-
-              <p>
-                Developed interactive dashboards that transform
-                operational data into accessible visual insights for
-                business users and decision-makers.
-              </p>
-
-              <p class="project-tools">
-                Power BI · Power Query · Excel · Data Visualization
-              </p>
-
-            </div>
-
-          </div>
-
+          <button class="project-tab" onclick="showProjectTab('personal-projects', this)">
+            Personal Projects
+          </button>
 
         </div>
+
+
+        <!-- COURSEWORK APPLIED PROJECTS -->
+
+        <div id="coursework-projects" class="project-panel active">
+
+          <div class="course-list">
+
+              <div class="course-item">
+                <p class="course-name"><span class="course-code">MGSC 673</span>Introduction to AI &amp; Deep Learning</p>
+                <p class="course-project">SortWise: Waste Material Image Classifier</p>
+                <p class="course-description">Built a 6-class image classifier to sort waste materials, comparing a custom CNN against a transfer-learned ResNet18 on TrashNet. Tested it on outside images (TACO and my own phone photos) and added a confidence threshold that flags uncertain predictions for human review.</p>
+                <p class="tag-label">Area</p>
+                <div class="course-skills with-label"><span class="area-tag">Sustainability</span></div>
+                <p class="tag-label">Technical skills</p>
+                <div class="course-skills with-label"><span class="skill-tag">Python</span><span class="skill-tag">Deep Learning</span><span class="skill-tag">CNNs</span><span class="skill-tag">Transfer Learning (ResNet18)</span><span class="skill-tag">Computer Vision</span></div>
+              </div>
+
+              <div class="course-item">
+                <p class="course-name"><span class="course-code">BUSA 693</span>Analytics &amp; Solution Consulting</p>
+                <p class="course-project">KPI Dashboard for a Non-Profit Client</p>
+                <p class="course-description">Serving as modeller and project manager on a five-person consulting team. Studied the client's ER diagram and wrote SQL Server queries to pull each KPI, helped recommend Power BI as the visualization tool, and broke the client's objectives into tasks, measurable KPIs and a shared project timeline.</p>
+                <p class="tag-label">Area</p>
+                <div class="course-skills with-label"><span class="area-tag">Community Service</span><span class="area-tag">Non-Profit</span></div>
+                <p class="tag-label">Technical skills</p>
+                <div class="course-skills with-label"><span class="skill-tag">SQL Server</span><span class="skill-tag">Power BI</span><span class="skill-tag">Data Modelling</span><span class="skill-tag">KPI Design</span><span class="skill-tag">Project Management</span></div>
+              </div>
+
+              <div class="course-item">
+                <p class="course-name"><span class="course-code">INSY 661</span>Data and Data Distribution in Analytics</p>
+                <p class="course-project"><a href="https://github.com/Prethela-Parvin/CareerCompass" target="_blank" rel="noopener">CareerCompass: AI-Powered Job Search ↗</a></p>
+                <p class="course-description">Built a semantic job search platform that matches natural-language queries to 15K+ LinkedIn job postings, using ChromaDB vector search and retrieval-augmented generation with Llama 3 running locally through Ollama.</p>
+                <p class="tag-label">Area</p>
+                <div class="course-skills with-label"><span class="area-tag">Recruitment &amp; HR Tech</span></div>
+                <p class="tag-label">Technical skills</p>
+                <div class="course-skills with-label"><span class="skill-tag">Python</span><span class="skill-tag">ChromaDB</span><span class="skill-tag">Vector Search</span><span class="skill-tag">RAG</span><span class="skill-tag">Llama 3</span><span class="skill-tag">Ollama</span></div>
+              </div>
+
+              <div class="course-item">
+                <p class="course-name"><span class="course-code">INSY 669</span>Text &amp; Social Media Analytics</p>
+                <p class="course-project">NoBully: Cyberbullying Text Analytics Tool</p>
+                <p class="course-description">Group project applying text analytics to detect cyberbullying. As story lead and final editor, I framed the business problem, wrote the managerial implications and executive summary, and shaped the final report and presentation.</p>
+                <p class="tag-label">Area</p>
+                <div class="course-skills with-label"><span class="area-tag">Online Safety</span><span class="area-tag">Social Media</span></div>
+                <p class="tag-label">Technical skills</p>
+                <div class="course-skills with-label"><span class="skill-tag">Text Analytics</span><span class="skill-tag">NLP</span><span class="skill-tag">Business Storytelling</span></div>
+              </div>
+
+              <div class="course-item">
+                <p class="course-name"><span class="course-code">INSY 674 / 684</span>Enterprise Machine Learning &amp; Data Science</p>
+                <p class="course-project"><a href="https://github.com/mariabssadh/spark_check" target="_blank" rel="noopener">Spark Check: Student Depression Screening Tool ↗</a></p>
+                <p class="course-description">A screening aid for university wellness services that predicts which students may develop significant depressive symptoms by the end of term, using five short start-of-term surveys. In INSY 674, our team compared models across feature sets; the final Ridge model cut prediction error by 49% versus the baseline. In INSY 684, we turned it into a working tool: a web page where staff enter survey scores, a model API, drift monitoring and automatic retraining. I own the project setup, automated tests and README documentation.</p>
+                <p class="tag-label">Area</p>
+                <div class="course-skills with-label"><span class="area-tag">Mental Health</span><span class="area-tag">Student Wellness</span></div>
+                <p class="tag-label">Technical skills</p>
+                <div class="course-skills with-label"><span class="skill-tag">Python</span><span class="skill-tag">Scikit-learn</span><span class="skill-tag">FastAPI</span><span class="skill-tag">Flask</span><span class="skill-tag">Docker</span><span class="skill-tag">MLflow</span><span class="skill-tag">Prefect</span><span class="skill-tag">Pytest</span><span class="skill-tag">GitHub Actions (CI/CD)</span></div>
+              </div>
+
+              <div class="course-item">
+                <p class="course-name"><span class="course-code">MGSC 661</span>Multivariate Statistical Analysis</p>
+                <p class="course-project">Predicting Reality TV Viewership</p>
+                <p class="course-description">Group project forecasting episode-level viewership of <em>The Bachelor</em> across 29 seasons with multiple linear regression, taking it from proof of concept to a final presentation of the drivers of audience size.</p>
+                <p class="tag-label">Area</p>
+                <div class="course-skills with-label"><span class="area-tag">Media &amp; Entertainment</span></div>
+                <p class="tag-label">Technical skills</p>
+                <div class="course-skills with-label"><span class="skill-tag">R</span><span class="skill-tag">Multiple Linear Regression</span><span class="skill-tag">Forecasting</span></div>
+              </div>
+
+              <div class="course-item">
+                <p class="course-name"><span class="course-code">RETL 407</span>Retail Management</p>
+                <p class="course-project">Product Portfolio Analysis: Plant-Based Frozen Desserts for Agropur Inc.</p>
+                <p class="course-description">Analyzed consumer and market data for Agropur Inc.'s plant-based frozen dessert line to identify customer segments and see how the products performed in the category. Turned the findings into data-driven recommendations on which products to keep, grow or rethink.</p>
+                <p class="tag-label">Area</p>
+                <div class="course-skills with-label"><span class="area-tag">Retail</span><span class="area-tag">Consumer Packaged Goods</span></div>
+                <p class="tag-label">Technical skills</p>
+                <div class="course-skills with-label"><span class="skill-tag">Python</span><span class="skill-tag">Power BI</span><span class="skill-tag">Customer Segmentation</span><span class="skill-tag">Consumer Analytics</span><span class="skill-tag">Product Portfolio Analysis</span></div>
+              </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- HACKATHONS & COMPETITIONS -->
+
+        <div id="hackathon-projects" class="project-panel">
+
+          <div class="course-list">
+
+              <div class="course-item">
+                <p class="course-name"><span class="course-code">Hackathon</span>ALDO Gen AI Retail Hackathon, Powered by AWS</p>
+                <p class="course-project">Agentic AI for Footwear Returns</p>
+                <p class="course-description">Designed an AWS-based system of three cooperating AI agents to help ALDO cut footwear return costs while keeping customers loyal. A Customer Agent gives fit guidance to prevent avoidable returns and handles return requests within policy rules. A Recovery Agent picks the best-value action for each returned shoe based on its condition, inventory, demand and cost. A Strategic Agent turns return data into product, operations and policy improvements. As Strategy &amp; Business Analyst, I shaped the business case, the phased delivery plan and the risk mitigations, including fairness checks, approval limits and an audit trail.</p>
+                <p class="tag-label">Area</p>
+                <div class="course-skills with-label"><span class="area-tag">Retail</span><span class="area-tag">Reverse Logistics</span></div>
+                <p class="tag-label">Technical skills</p>
+                <div class="course-skills with-label"><span class="skill-tag">Agentic AI</span><span class="skill-tag">Amazon Bedrock</span><span class="skill-tag">Strands Agents SDK</span><span class="skill-tag">AWS Lambda</span><span class="skill-tag">Amazon S3</span><span class="skill-tag">DynamoDB</span><span class="skill-tag">QuickSight</span><span class="skill-tag">Business Case Development</span></div>
+              </div>
+
+              <div class="course-item">
+                <p class="course-name"><span class="course-code">Case Competition</span>Retail Innovation Challenge: Bota Bota Spa</p>
+                <p class="course-project">Capacity Utilization and Growing Off-Season Demand</p>
+                <p class="course-description">Bota Bota, Montreal's floating spa, had grown its capacity by 30% but was using only about half of it, with weak guest sentiment on price and food. Our three-person team set a goal of 210,000 annual visits by September 2027 while protecting a 46% gross margin and a 4.5+ Google rating. We proposed two solutions: shifting marketing spend toward affluent tourists and locals with trackable placements and creator partnerships, and building hotel, corporate wellness and spa-dining packages to fill quiet weekday and winter slots. Each came with measurable success metrics, a four-quarter rollout plan and risk mitigations.</p>
+                <p class="tag-label">Area</p>
+                <div class="course-skills with-label"><span class="area-tag">Wellness &amp; Hospitality</span><span class="area-tag">Tourism</span></div>
+                <p class="tag-label">Technical skills</p>
+                <div class="course-skills with-label"><span class="skill-tag">SWOT Analysis</span><span class="skill-tag">Customer Sentiment Analysis</span><span class="skill-tag">Marketing Analytics</span><span class="skill-tag">KPI &amp; Success Metrics</span><span class="skill-tag">Capacity &amp; Demand Planning</span><span class="skill-tag">Implementation Planning</span></div>
+              </div>
+
+              <div class="course-item">
+                <p class="course-name"><span class="course-code">Hackathon</span>ScopeAI Hackathon</p>
+                <p class="course-project">AI Early Warning for Patient Deterioration in ER Waiting Rooms</p>
+                <p class="course-description">Patients in the MUHC Glen adult ER can wait 6 to 11 hours after triage, and some get worse without anyone noticing. Our team designed an early-warning system that combines wearable vital-sign data, the patient's health record, triage scores and symptoms reported through a multilingual web app. An XGBoost model re-scores each lower-acuity patient every five minutes and flags those at risk of deteriorating within 30 minutes for earlier nurse reassessment. As Solutions Architect, I designed how the wearables, web app, EHR integration and alert system fit together, alongside a phased $200K pilot plan and safeguards for false alarms, missing data, privacy and equity.</p>
+                <p class="tag-label">Area</p>
+                <div class="course-skills with-label"><span class="area-tag">Healthcare</span><span class="area-tag">Patient Safety</span></div>
+                <p class="tag-label">Technical skills</p>
+                <div class="course-skills with-label"><span class="skill-tag">Solution Architecture</span><span class="skill-tag">XGBoost</span><span class="skill-tag">Predictive Modelling</span><span class="skill-tag">EHR Integration</span><span class="skill-tag">Wearable &amp; IoT Data</span><span class="skill-tag">Responsible AI</span></div>
+              </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- PERSONAL PROJECTS -->
+
+        <div id="personal-projects" class="project-panel">
+
+          <div class="course-list">
+
+              <div class="course-item">
+                <p class="course-name">Shift Schedule Optimizer</p>
+                <p class="course-description">In workplaces with many shifts and staff who each have different availability, hours often end up unevenly split. I'm building an optimization tool that takes the shifts that need covering and each employee's availability, then assigns shifts so everyone gets a fair, equitable share of working hours. Staff enter their availability and the existing shifts in Excel, and a Python optimization model builds the schedule. Next, I plan to turn it into a web platform.</p>
+                <p class="tag-label">Area</p>
+                <div class="course-skills with-label"><span class="area-tag">Operations</span><span class="area-tag">Workforce Planning</span></div>
+                <p class="tag-label">Technical skills</p>
+                <div class="course-skills with-label"><span class="skill-tag">Optimization</span><span class="skill-tag">Python</span><span class="skill-tag">Excel</span></div>
+              </div>
+
+          </div>
+
+        </div>
+
 
       </section>
 
@@ -1269,8 +1194,6 @@
     </main>
 
   </div>
-
-
 
 
   <!-- ========================================================
@@ -1303,7 +1226,6 @@
         .classList.add("active");
 
 
-
       /* Remove active style from buttons */
 
       document
@@ -1320,77 +1242,27 @@
       button.classList.add("active");
 
 
-
-      /* Reset education whenever Education is opened */
-
-      if(sectionId === "education") {
-
-        showEducationList();
-
-      }
-
     }
 
 
+    /* PROJECT SUB-TABS */
 
-
-    /* OPEN EDUCATION DETAIL */
-
-    function showEducationDetail(detailId) {
-
-
-      /* Hide education cards */
+    function showProjectTab(panelId, button) {
 
       document
-        .getElementById("education-list")
-        .style.display = "none";
-
-
-      /* Hide all detail pages */
-
-      document
-        .querySelectorAll(".education-details")
-        .forEach(function(detail) {
-
-          detail.style.display = "none";
-
+        .querySelectorAll(".project-panel")
+        .forEach(function(panel) {
+          panel.classList.remove("active");
         });
 
-
-      /* Show selected education */
-
       document
-        .getElementById(detailId)
-        .style.display = "block";
-
-
-      window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-      });
-
-    }
-
-
-
-
-    /* RETURN TO EDUCATION CARDS */
-
-    function showEducationList() {
-
-
-      document
-        .querySelectorAll(".education-details")
-        .forEach(function(detail) {
-
-          detail.style.display = "none";
-
+        .querySelectorAll(".project-tab")
+        .forEach(function(tab) {
+          tab.classList.remove("active");
         });
 
-
-      document
-        .getElementById("education-list")
-        .style.display = "block";
+      document.getElementById(panelId).classList.add("active");
+      button.classList.add("active");
 
     }
 
